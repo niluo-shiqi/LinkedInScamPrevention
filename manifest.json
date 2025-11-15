@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "LinkedIn Job Scam Checker",
+  "version": "0.1",
+  "description": "Flags suspicious patterns in LinkedIn job listings.",
+  "content_scripts": [
+    {
+      "matches": ["*://www.linkedin.com/jobs/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
